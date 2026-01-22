@@ -1,10 +1,58 @@
-AD-01: Project Version Selection
-Date: Week 3
+# Iteration 1
+
+AD-00: Project Version Selection
+Date: Week 2
 Decision:
 We will implement Version 2: Client-Side Rendering with a Monolithic Architecture.
 
 Rationale:
-Explain why this option was chosen over the alternatives.
+We did research on the topic and learned that it is a highly relevant skill, and has real world implementation.
 
-Consequences:
-Explain what this decision implies for future design and implementation.
+
+AD-01: Development Tools & Environment
+Date: Week 2
+Decision: 
+We decided to use Github as our version control, VS Code will be the IDE used throughout the project, Astah will be our System design tool for the architecture, and Github desktop will be used for branching. 
+
+Rationale: 
+These are tools we are familiar with, and also recommended by the course.
+
+AD-02: Team Collaboration & Remote Work
+Date: Week 2
+Decision: 
+We have decided to work remotely unless otherwise necessary to meet, Discord will be our main communication tool.
+
+Rationale: 
+The group is familiar with the tool, and remote work simplifies time adjustments and meetings. 
+
+AD-03: Tech Stack
+Date: Week 2
+Decision: 
+We've decided with Node.js/Express for the backend and React for the frontend.
+
+Rationale: 
+It matches the description and course sample from version 2. The team also has relevant experience in these, and allows for more time focusing on the actual architecture, rather then learning new frameworks.
+
+AD-04: Data Persistence
+Date: Week 2
+Decision: 
+Decided for PostgreSQL database through Sequelize as the Object Relational Mapping (ORM)
+
+Rationale:
+The recruitment system requires relational data and sequelize simplifies database interactions.
+
+AD-05: API Style
+Date: Week 2
+Decision:
+We decided for REST API using JSON for data exchange.
+
+Rationale: 
+It is a Industry standard, necessary for handling Cross-Origin Requests (CORS) between frontend and backend, and also the team is familiar with this from previous works.
+
+AD-06: Architectural Layering
+Date: Week 2
+Decision: 
+We decided follow the structure layout provided from the course literature, wherein it will be  a 4-layer Architecture: View, Controller, Model, Integration layers.
+
+Rationale:
+It follows the standard architectural pattern provided by the course, ensures low coupling, and is familiar to the team from previous works.
