@@ -12,7 +12,7 @@ We did research on the topic and learned that it is a highly relevant skill, and
 **AD-01:** Development Tools & Environment
 Date: Week 2
 Decision: 
-We decided to use Github as our version control, VS Code will be the IDE used throughout the project, Astah will be our System design tool for the architecture, and Github desktop will be used for branching. 
+We decided to use Github as our version control, VS Code will be the IDE used throughout the project, Astah will be our System design tool for the architecture.
 
 Rationale: 
 These are tools we are familiar with, and also recommended by the course.
@@ -56,3 +56,15 @@ We decided follow the structure layout provided from the course literature, wher
 
 Rationale:
 It follows the standard architectural pattern provided by the course, ensures low coupling, and is familiar to the team from previous works.
+
+**AD-07:** Git Usage & Integration Strategy
+Date: Week 2
+Decision: 
+We decided to use git branches for development and changes are integrated through pull requests to the main branch. Furthermore, code from different group members is merged and tested together in the shared repository.
+
+Rationale: This supports frequent integration as required by the course and ensures that all group members contribute more or less equally to the codebase.
+
+**AD-08**: Decision-Making Process 
+Date: Week 2 
+Decision:
+All architectural and technical decisions are made collaboratively within the group. Decisions are discussed during meetings and documented as AD:s on the GitHub Wiki.
