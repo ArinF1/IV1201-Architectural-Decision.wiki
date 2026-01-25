@@ -3,7 +3,9 @@
 **AD-00:** Project Version Selection
 
 Date: Week 2
+
 Decision:
+
 We will implement Version 2: Client-Side Rendering with a Monolithic Architecture.
 
 Rationale:
