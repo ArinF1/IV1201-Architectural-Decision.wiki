@@ -68,3 +68,23 @@ Rationale: This supports frequent integration as required by the course and ensu
 Date: Week 2 
 Decision:
 All architectural and technical decisions are made collaboratively within the group. Decisions are discussed during meetings and documented as AD:s on the GitHub Wiki.
+
+Rationale: This will keep teammates informed, and avoids communication complications
+
+**AD-09**: Cloud Hosting Platform
+Date: Week 2 
+Decision:
+Heroku was agreed upon as the cloud host.
+
+Rationale:
+It's displayed in the lectures which shows that it is viable and even recommended, it integrates well with Github, supports JavaScript and Express applications.
+
+**AD-09**: Build tool
+Date: Week 2
+Decision:
+We decided and agreed with using npm as the build tool for both frontend and backend.
+
+Rationale:
+the standard build tool for Node.js and Javascript apps is npm, and it integrates smoothly with Express and pipelines like CI/CD if implemented. 
+
+
