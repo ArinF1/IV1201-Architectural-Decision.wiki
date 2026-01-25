@@ -79,7 +79,7 @@ Heroku was agreed upon as the cloud host.
 Rationale:
 It's displayed in the lectures which shows that it is viable and even recommended, it integrates well with Github, supports JavaScript and Express applications.
 
-**AD-09**: Build tool
+**AD-10**: Build tool
 Date: Week 2
 Decision:
 We decided and agreed with using npm as the build tool for both frontend and backend.
@@ -87,4 +87,20 @@ We decided and agreed with using npm as the build tool for both frontend and bac
 Rationale:
 the standard build tool for Node.js and Javascript apps is npm, and it integrates smoothly with Express and pipelines like CI/CD if implemented. 
 
+**AD-11**: Frontend Project Setup
+Date: Week 2
+Decision:
+We set up Frontend via Vite for React, more specifically Javascript + SWC.
 
+Rationale:
+This is a fast and stable environment for development, it aligns with course expectations, and avoids architecturally introducing other commitments like TypeScript.
+
+**AD-12:** Backend Project Setup
+Date: Week 2
+Decision: 
+We set up Backend as a Node.js app via Express, structured according to 4 layer MVC (+ Integration), added core backend dependencies such as Sequelize and libraries like CORS and dotenv.
+
+Rationale:
+These are all core practices explained in lectures, they are compatible with the task and are in accordance to course lectures. These are also standard libraries for configuration and overall project requirements which will simplify the development process.
+
+ 
