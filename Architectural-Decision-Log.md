@@ -129,4 +129,82 @@ We set up Backend as a Node.js app via Express, structured according to 4 layer 
 Rationale:
 These are all core practices explained in lectures, they are compatible with the task and are in accordance to course lectures. These are also standard libraries for configuration and overall project requirements which will simplify the development process.
 
- 
+
+# Iteration 2
+
+**AD-13:** Scope on Vertical Slice
+
+Date: Week 3-4
+
+Decision:
+We decided to implement a minimal vertical slice via a message resource. This also includes the POST /api/messages endpoint for storing data and the GET /api/messages endpoint when reading data.
+
+Rationale:
+The purpose is to focus on just implementing one minimal endpoint to show that all backend layers are connected, this will prove that the architecture holds without adding complexity yet.
+
+
+**AD-14:** Database set up for developing
+
+Date: Week 3-4
+
+Decision:
+We use PostGreSQL to begin developing, we use Docker compose, and also connect it using a DATABASE_URL environment variable.
+
+Rationale:
+This is an easy setup which can be shared with issues across the group, it works well with Sequelize and hosting platforms.
+
+
+**AD-15:** Database initialize strategy
+
+Date: Week 3-4
+
+Decision:
+Sequelize is initialized when backend starts, using sequelize.sync() which creates database tables during development process. 
+
+Rationale:
+This allows for quick set up when working with a database, it will be more advanced in migration handling that can also be added later when necessary.
+
+
+**AD-16:** Integration layer
+
+Date: Week 3-4
+
+Decision:
+Database access is handled in the integration via repository files. The controllers will not access Sequelize models.
+
+Rationale:
+The database logic will be kept separate from application logic. This follows the layered architecture we decided to implement.
+
+
+**AD-17:** Error Handling (Backend)
+
+Date: Week 3-4
+
+Decision:
+Backend errors are handled through single global error handling that will return the JSON error responses.
+
+Rationale:
+We have experience implementing errors in this format, and it will keep the code clean. Additionally the backend behaviour will be easier to debug.
+
+
+**AD-18:** CORS Config.
+
+Date: Week 3-4
+
+Decision: 
+CORS is enabled in the backend. It will be configured to use an environment variable that specifies the frontend origin allowed.
+
+Rationale:
+Client-side rendering is required for CORS when running frontend and backend that run separately on different ports/domains.
+
+
+**AD-19:** Iteration 2 completion consideration
+
+Date: Week 3-4
+
+Decision:
+Iteration 2 is considered complete when the required work done leads to one HTTP request successfully passing through the backend layers, storing data in the database, and returning the expected response. 
+
+Rationale: 
+This will allow us to focus on the necessary work needed to be structured and done rather than working on complex tasks, or even being distracted in other phases. This will then confirm that the backend architecture has been correctly implemented.
+
