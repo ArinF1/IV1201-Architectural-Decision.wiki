@@ -137,7 +137,7 @@ These are all core practices explained in lectures, they are compatible with the
 Date: Week 3-4
 
 Decision:
-We decided to implement a minimal vertical slice via a message resource. This also includes the POST /api/messages endpoint for storing data and the GET /api/messages endpoint when reading data.
+We decided to implement the POST /api/messages endpoint for storing data and the GET /api/messages endpoint when reading data.
 
 Rationale:
 The purpose is to focus on just implementing one minimal endpoint to show that all backend layers are connected, this will prove that the architecture holds without adding complexity yet.
