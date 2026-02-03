@@ -148,7 +148,7 @@ The purpose is to focus on just implementing one minimal endpoint to show that a
 Date: Week 3-4
 
 Decision:
-We use PostGreSQL to begin developing, we use Docker compose, and also connect it using a DATABASE_URL environment variable.
+We decided to use PostGreSQL to begin developing, we will use Docker compose, and also connect it using a DATABASE_URL environment variable.
 
 Rationale:
 This is an easy setup which can be shared with issues across the group, it works well with Sequelize and hosting platforms.
@@ -159,7 +159,7 @@ This is an easy setup which can be shared with issues across the group, it works
 Date: Week 3-4
 
 Decision:
-Sequelize is initialized when backend starts, using sequelize.sync() which creates database tables during development process. 
+We decided to use Sequelize for initializing when backend starts, using sequelize.sync() which creates database tables during development process. 
 
 Rationale:
 This allows for quick set up when working with a database, it will be more advanced in migration handling that can also be added later when necessary.
@@ -170,7 +170,7 @@ This allows for quick set up when working with a database, it will be more advan
 Date: Week 3-4
 
 Decision:
-Database access is handled in the integration via repository files. The controllers will not access Sequelize models.
+We decided that Database access is handled in the integration via repository files. The controllers will not access Sequelize models.
 
 Rationale:
 The database logic will be kept separate from application logic. This follows the layered architecture we decided to implement.
@@ -181,7 +181,7 @@ The database logic will be kept separate from application logic. This follows th
 Date: Week 3-4
 
 Decision:
-Backend errors are handled through single global error handling that will return the JSON error responses.
+We decided backend errors are handled through single global error handling that will return the JSON error responses.
 
 Rationale:
 We have experience implementing errors in this format, and it will keep the code clean. Additionally the backend behaviour will be easier to debug.
@@ -192,18 +192,69 @@ We have experience implementing errors in this format, and it will keep the code
 Date: Week 3-4
 
 Decision: 
-CORS is enabled in the backend. It will be configured to use an environment variable that specifies the frontend origin allowed.
+We decided for CORS enabling in the backend. It will be configured to use an environment variable that specifies the frontend origin allowed.
 
 Rationale:
 Client-side rendering is required for CORS when running frontend and backend that run separately on different ports/domains.
 
+**AD-19:** Controller logic
 
-**AD-19:** Iteration 2 completion consideration
+Date: Week 3-4
+
+Decision: 
+We decided that controller handles HTTP related tasks only, like reading request data, and sending HTTP response. The logic for validating and coordinating database operations will be placed in separate classes, that are for being called by tthe controllers.
+
+Rationale:
+The controller is kept simple, focuses on HTTP request, and avoids db access, making the application logic easier to maintain.
+
+**AD-20:** View layer and routing
 
 Date: Week 3-4
 
 Decision:
-Iteration 2 is considered complete when the required work done leads to one HTTP request successfully passing through the backend layers, storing data in the database, and returning the expected response. 
+We decided for Express routers, and to mount all backend routes under /api/... paths in our app.js file. The routes are not expected to have any business logic or db access.
+
+Rationale:
+This will help keep the responsibilities separated and also leaves the routing structure clean.
+
+
+**AD-21:** JSON responses
+
+Week: 3-4
+
+Decision: 
+We decided for simple JSON responses via simple format and standard HTTP status codes. Expected is 201 for POST requests and 200 for GET requests.
+
+Rationale:
+We are in the early phases and working to build the skeletal template, therefore a simple response format will keep testing and debugging easy. In the future iterations, when more complex code is added and frontend integration begins, then this will be updated for complex responses. 
+
+
+**AD-22:** Startup and Configuration
+
+Date: Week 3-4
+
+Decision:
+We decided for environment variables that will be loaded before db modules usage, and also for db initialization before server starts accepting HTTP requests.
+
+Rationale:
+Avoids startup errors due to missing configurations.
+
+**AD-23:** Manual testing verification
+
+Date: Week 3-4
+
+Decision:
+We decided to test backend end-to-end flow via manual HTTP requests with curl tool.
+
+Rationale:
+This allows us to verify the backend works accordingly and is connected in all layers as expected.
+
+**AD-24:** Iteration 2 completion consideration
+
+Date: Week 3-4
+
+Decision:
+We decided that iteration 2 is considered complete when the required work done leads to one HTTP request successfully passing through the backend layers, storing data in the database, and returning the expected response. 
 
 Rationale: 
 This will allow us to focus on the necessary work needed to be structured and done rather than working on complex tasks, or even being distracted in other phases. This will then confirm that the backend architecture has been correctly implemented.
