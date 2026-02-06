@@ -259,3 +259,87 @@ We decided that iteration 2 is considered complete when the required work done l
 Rationale: 
 This will allow us to focus on the necessary work needed to be structured and done rather than working on complex tasks, or even being distracted in other phases. This will then confirm that the backend architecture has been correctly implemented.
 
+
+# Iteration 3
+
+**AD-25:** Renaming
+
+Date: Week 5-6
+
+Decision:
+We decided to rename files, functions, and variables to recruitment related naming to achieve finalized production level code in the backend, i.e: Application, getUserID, etc.
+
+Rationale:
+This achieves clarity and upholds to the project requirements.
+
+**AD-26:** Implementing database script with Docker
+
+Date: Week 5-6
+
+Decision:
+We decided to implement the required provided db script, existing-database.sql. This will be the basis for our db schema and integrated into our PostgreSQL setup that is localized via docker. Docker will be used for developing and testing in a easy accessible environment by all group members.
+
+Rationale:
+This provided SQL script is an expected course requirement and needs to be integrated with the system to be fully functional. Docker ensures workflow between all group members is consistently the same during development and reduces overall environment related issues.
+
+**AD-27:** Authentication and hashing
+
+Date: Week 5-6
+
+Decision:
+We decided to implement user authentication, and password hashing. This will be done via a hashing library like Bcrypt.
+
+Rationale:
+Authentication is a requirement for the project, and password hashing will increase security.
+
+**AD-28:** Recruiter-applicant roles
+
+Date: Week 5-6
+
+Decision:
+We decided to implement the role-based system according to authorization restrictions between recruiters and applicants, according to JWT token which after logging in contains user id and role. In the frontend the token will include authorization header for protected requests, and the backend will verify the token and enfore the role accordingly.
+
+Rationale:
+The recruitment system requires different access levels based on the who holds authorization. This means only recruiters should have access.
+
+**AD-29:** Login page
+
+Date: Week 5-6
+
+Decision:
+We decided to implement the frontend GUI for login page wherein credentials like username, password, email, etc, can be used for creating account/applicant. A authentication token will be delegated after successful login, for user specific identification.
+
+Rationale:
+Authentication is a requirement in the recruitment system and its functionality. Token usage also keeps frontend and backend separate and supports the client side rendering.
+
+**AD-30:** Application page
+
+Date: Week 5-6
+
+Decision: 
+We decided to implement the frontend GUI for the page where applicants can apply for a position. This is a main functionality.
+
+Rationale:
+This is a core functionality in the system and will utilize all backend layers accordingly.
+
+**AD-31:** Transactions for applicant submissions
+
+Date: Week 5-6
+
+Decision:
+
+
+Rationale:
+
+**AD-33:** Cloud deployment with environment configuration
+
+Date: Week 5-6
+
+Decision:
+We decided to deploy the backend application to heroku cloud platform and configure according to our .env variables that will then be provided by Heroku during runtime.
+
+Rationale:
+...
+
+
+
