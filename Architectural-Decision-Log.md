@@ -153,19 +153,7 @@ We decided to use PostGreSQL to begin developing, we will use Docker compose, an
 Rationale:
 This is an easy setup which can be shared with issues across the group, it works well with Sequelize and hosting platforms.
 
-
-**AD-15:** Database initialize strategy
-
-Date: Week 3-4
-
-Decision:
-We decided to use Sequelize for initializing when backend starts, using sequelize.sync() which creates database tables during development process. 
-
-Rationale:
-This allows for quick set up when working with a database, it will be more advanced in migration handling that can also be added later when necessary.
-
-
-**AD-16:** Integration layer
+**AD-15:** Integration layer
 
 Date: Week 3-4
 
@@ -176,7 +164,7 @@ Rationale:
 The database logic will be kept separate from application logic. This follows the layered architecture we decided to implement.
 
 
-**AD-17:** Error Handling (Backend)
+**AD-16:** Error Handling (Backend)
 
 Date: Week 3-4
 
@@ -187,7 +175,7 @@ Rationale:
 We have experience implementing errors in this format, and it will keep the code clean. Additionally the backend behaviour will be easier to debug.
 
 
-**AD-18:** CORS Config.
+**AD-17:** CORS Config.
 
 Date: Week 3-4
 
@@ -197,7 +185,7 @@ We decided for CORS enabling in the backend. It will be configured to use an env
 Rationale:
 Client-side rendering is required for CORS when running frontend and backend that run separately on different ports/domains.
 
-**AD-19:** Controller logic
+**AD-18:** Controller logic
 
 Date: Week 3-4
 
@@ -207,7 +195,7 @@ We decided that controller handles HTTP related tasks only, like reading request
 Rationale:
 The controller is kept simple, focuses on HTTP request, and avoids db access, making the application logic easier to maintain.
 
-**AD-20:** View layer and routing
+**AD-19:** View layer and routing
 
 Date: Week 3-4
 
@@ -218,7 +206,7 @@ Rationale:
 This will help keep the responsibilities separated and also leaves the routing structure clean.
 
 
-**AD-21:** JSON responses
+**AD-20:** JSON responses
 
 Week: 3-4
 
@@ -229,7 +217,7 @@ Rationale:
 We are in the early phases and working to build the skeletal template, therefore a simple response format will keep testing and debugging easy. In the future iterations, when more complex code is added and frontend integration begins, then this will be updated for complex responses. 
 
 
-**AD-22:** Startup and Configuration
+**AD-21:** Startup and Configuration
 
 Date: Week 3-4
 
@@ -239,7 +227,7 @@ We decided for environment variables that will be loaded before db modules usage
 Rationale:
 Avoids startup errors due to missing configurations.
 
-**AD-23:** Manual testing verification
+**AD-22:** Manual testing verification
 
 Date: Week 3-4
 
@@ -249,7 +237,7 @@ We decided to test backend end-to-end flow via manual HTTP requests with curl to
 Rationale:
 This allows us to verify the backend works accordingly and is connected in all layers as expected.
 
-**AD-24:** Iteration 2 completion consideration
+**AD-23:** Iteration 2 completion consideration
 
 Date: Week 3-4
 
@@ -262,7 +250,7 @@ This will allow us to focus on the necessary work needed to be structured and do
 
 # Iteration 3
 
-**AD-25:** Renaming
+**AD-24:** Renaming
 
 Date: Week 5-6
 
@@ -272,7 +260,7 @@ We decided to rename files, functions, and variables to recruitment related nami
 Rationale:
 This achieves clarity and upholds to the project requirements.
 
-**AD-26:** Implementing database script with Docker
+**AD-25:** Implementing database script with Docker
 
 Date: Week 5-6
 
@@ -282,7 +270,7 @@ We decided to implement the required provided db script, existing-database.sql. 
 Rationale:
 This provided SQL script is an expected course requirement and needs to be integrated with the system to be fully functional. Docker ensures workflow between all group members is consistently the same during development and reduces overall environment related issues.
 
-**AD-27:** Authentication and hashing
+**AD-26:** Authentication and hashing
 
 Date: Week 5-6
 
@@ -292,7 +280,7 @@ We decided to implement user authentication, and password hashing. This will be 
 Rationale:
 Authentication is a requirement for the project, and password hashing will increase security.
 
-**AD-28:** Recruiter-applicant roles
+**AD-27:** Recruiter-applicant roles
 
 Date: Week 5-6
 
@@ -302,7 +290,7 @@ We decided to implement the role-based system according to authorization restric
 Rationale:
 The recruitment system requires different access levels based on the who holds authorization. This means only recruiters should have access.
 
-**AD-29:** Login page
+**AD-28:** Login page
 
 Date: Week 5-6
 
@@ -312,7 +300,7 @@ We decided to implement the frontend GUI for login page wherein credentials like
 Rationale:
 Authentication is a requirement in the recruitment system and its functionality. Token usage also keeps frontend and backend separate and supports the client side rendering.
 
-**AD-30:** Application page
+**AD-29:** Application page
 
 Date: Week 5-6
 
@@ -322,7 +310,7 @@ We decided to implement the frontend GUI for the page where applicants can apply
 Rationale:
 This is a core functionality in the system and will utilize all backend layers accordingly.
 
-**AD-31:** Transactions for applicant submissions
+**AD-30:** Transactions for applicant submissions
 
 Date: Week 5-6
 
@@ -331,7 +319,7 @@ Decision:
 
 Rationale:
 
-**AD-33:** Cloud deployment with environment configuration
+**AD-31:** Cloud deployment with environment configuration
 
 Date: Week 5-6
 
