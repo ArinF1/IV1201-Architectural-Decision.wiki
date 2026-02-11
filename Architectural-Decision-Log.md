@@ -285,17 +285,17 @@ Authentication is a requirement for the project, and password hashing will incre
 Date: Week 5-6
 
 Decision:
-We decided to implement the role-based system according to authorization restrictions between recruiters and applicants, according to JWT token which after logging in contains user id and role. In the frontend the token will include authorization header for protected requests, and the backend will verify the token and enfore the role accordingly.
+We decided to implement the role-based system according to authorization restrictions between recruiters and applicants, according to JWT token which after logging in contains user id and role. In the frontend the token will include authorization header for protected requests, and the backend will verify the token and enfore the role accordingly. This is based on the db wherein role_id 1 and 2 which refer to Recruiter and Applicant.
 
 Rationale:
-The recruitment system requires different access levels based on the who holds authorization. This means only recruiters should have access.
+The recruitment system requires different access levels based on the who holds authorization. This means only recruiters should have access to handling applicants and authority over accepting or denying.
 
 **AD-28:** Login page
 
 Date: Week 5-6
 
 Decision:
-We decided to implement the frontend GUI for login page wherein credentials like username, password, email, etc, can be used for creating account/applicant. A authentication token will be delegated after successful login, for user specific identification.
+We decided to implement the frontend GUI for login page wherein credentials like username, password, email, etc, can be used for registering account/applicant. A authentication token will be delegated after successful login, for user specific identification.
 
 Rationale:
 Authentication is a requirement in the recruitment system and its functionality. Token usage also keeps frontend and backend separate and supports the client side rendering.
@@ -305,7 +305,7 @@ Authentication is a requirement in the recruitment system and its functionality.
 Date: Week 5-6
 
 Decision: 
-We decided to implement the frontend GUI for the page where applicants can apply for a position. This is a main functionality.
+We decided to implement the frontend GUI for the page where applicants can apply for a position. This is a main functionality according to use case 5.3.
 
 Rationale:
 This is a core functionality in the system and will utilize all backend layers accordingly.
@@ -319,7 +319,18 @@ Decision:
 
 Rationale:
 
-**AD-31:** Cloud deployment with environment configuration
+
+**AD-31:** Application derives from specified categories/relations
+
+Date: Week 5-6
+
+Decision:
+Applications are derived from the competence and availability tables. 
+
+Rationale:
+Classifying an applicant from a combination of existing db tables keeps the data consistent and also aligns with the architectural structure.
+
+**AD-32:** Cloud deployment with environment configuration
 
 Date: Week 5-6
 
@@ -327,7 +338,7 @@ Decision:
 We decided to deploy the backend application to heroku cloud platform and configure according to our .env variables that will then be provided by Heroku during runtime.
 
 Rationale:
-...
+Cloud deployment increases the production like environment of the application.
 
 
 
