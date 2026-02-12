@@ -348,7 +348,7 @@ Decision: We decided to implement the “several languages” requirement using 
 
 Rationale: The future requirement explicitly calls for a multilingual application form; client-side i18n enables quick language switching without changing stored applicant data.
 
-**AD-34**: Administration sorting/filtering location
+**AD-34**: Administration sorting/filtering
 
 Date: Week 5-6
 
