@@ -340,5 +340,18 @@ We decided to deploy the backend application to heroku cloud platform and config
 Rationale:
 Cloud deployment increases the production like environment of the application.
 
+**AD-33:** Multi-language application form (client-side i18n)
 
+Date: Week 5-6
 
+Decision: We decided to implement the “several languages” requirement using client-side internationalization (i18n), with translation keys covering application submission, administration UI labels, and validation messages.
+
+Rationale: The future requirement explicitly calls for a multilingual application form; client-side i18n enables quick language switching without changing stored applicant data.
+
+**AD-34**: Administration sorting/filtering location (client-side)
+
+Date: Week 5-6
+
+Decision: We decided to do sorting and filtering in the recruiter UI (client-side) using the fetched application data, instead of adding separate backend query variants for each sort/filter option at this stage.
+
+Rationale: Keeps the backend API simpler while meeting the recruiter administration needs in the browser-based UI.
