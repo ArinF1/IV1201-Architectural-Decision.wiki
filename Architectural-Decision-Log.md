@@ -340,7 +340,7 @@ We decided to deploy the backend application to heroku cloud platform and config
 Rationale:
 Cloud deployment increases the production like environment of the application.
 
-**AD-33:** Multi-language application form (client-side i18n)
+**AD-33:** Multi-language application form
 
 Date: Week 5-6
 
@@ -348,7 +348,7 @@ Decision: We decided to implement the “several languages” requirement using 
 
 Rationale: The future requirement explicitly calls for a multilingual application form; client-side i18n enables quick language switching without changing stored applicant data.
 
-**AD-34**: Administration sorting/filtering location (client-side)
+**AD-34**: Administration sorting/filtering location
 
 Date: Week 5-6
 
