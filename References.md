@@ -1,5 +1,4 @@
-* Docker demo used for docking compose
-https://markmichon.com/docker-compose-postgresql/
+* [Docker demo used for Docker Compose with PostgreSQL](https://markmichon.com/docker-compose-postgresql/)
 
 * Express routing guide used for implementing view routes and structuring HTTP endpoints
   [https://expressjs.com/en/guide/routing.html](https://expressjs.com/en/guide/routing.html]
