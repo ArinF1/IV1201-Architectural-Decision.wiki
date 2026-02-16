@@ -315,17 +315,17 @@ This is a core functionality in the system and will utilize all backend layers a
 Date: Week 5-6
 
 Decision:
-
+We implemenent application submissions as executions with single db transactions, which start and end in the application layer. This spans all related persistence operations.
 
 Rationale:
-
+Applications compose of multiple db tables. Therefore, tranactional executions require atomicity to prevent incomplete db inputs, as this would create partial persistence.
 
 **AD-31:** Application derives from specified categories/relations
 
 Date: Week 5-6
 
 Decision:
-Applications are derived from the competence and availability tables. 
+Applications will be derived from the competence and availability tables. 
 
 Rationale:
 Classifying an applicant from a combination of existing db tables keeps the data consistent and also aligns with the architectural structure.
