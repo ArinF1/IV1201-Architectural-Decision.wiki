@@ -270,7 +270,17 @@ We decided to implement the required provided db script, existing-database.sql. 
 Rationale:
 This provided SQL script is an expected course requirement and needs to be integrated with the system to be fully functional. Docker ensures workflow between all group members is consistently the same during development and reduces overall environment related issues.
 
-**AD-26:** Authentication and hashing
+**AD-26:** Sequelize models aligned with database schema
+
+Date: Week 5-6
+
+Decision:
+We decided to configure Sequelize models that match the db schema.
+
+Rationale:
+Aligns structurally, ensures thats the frontend will have reliable queries which will display persisted data.
+
+**AD-27:** Authentication and hashing
 
 Date: Week 5-6
 
@@ -280,7 +290,7 @@ We decided to implement user authentication, and password hashing. This will be 
 Rationale:
 Authentication is a requirement for the project, and password hashing will increase security.
 
-**AD-27:** Recruiter-applicant roles
+**AD-28:** Recruiter-applicant roles
 
 Date: Week 5-6
 
@@ -290,7 +300,7 @@ We decided to implement the role-based system according to authorization restric
 Rationale:
 The recruitment system requires different access levels based on the who holds authorization. This means only recruiters should have access to handling applicants and authority over accepting or denying.
 
-**AD-28:** Login page
+**AD-29:** Login page
 
 Date: Week 5-6
 
@@ -300,7 +310,7 @@ We decided to implement the frontend GUI for login page wherein credentials like
 Rationale:
 Authentication is a requirement in the recruitment system and its functionality. Token usage also keeps frontend and backend separate and supports the client side rendering.
 
-**AD-29:** Application page
+**AD-30:** Application page
 
 Date: Week 5-6
 
@@ -310,7 +320,7 @@ We decided to implement the frontend GUI for the page where applicants can apply
 Rationale:
 This is a core functionality in the system and will utilize all backend layers accordingly.
 
-**AD-30:** Transactions for applicant submissions
+**AD-31:** Transactions for applicant submissions
 
 Date: Week 5-6
 
@@ -320,7 +330,7 @@ We implemenent application submissions as executions with single db transactions
 Rationale:
 Applications compose of multiple db tables. Therefore, tranactional executions require atomicity to prevent incomplete db inputs, as this would create partial persistence.
 
-**AD-31:** Application derives from specified categories/relations
+**AD-32:** Application derives from specified categories/relations
 
 Date: Week 5-6
 
@@ -330,7 +340,7 @@ Applications will be derived from the competence and availability tables.
 Rationale:
 Classifying an applicant from a combination of existing db tables keeps the data consistent and also aligns with the architectural structure.
 
-**AD-32:** Cloud deployment with environment configuration
+**AD-33:** Cloud deployment with environment configuration
 
 Date: Week 5-6
 
@@ -340,7 +350,7 @@ We decided to deploy the backend application to heroku cloud platform and config
 Rationale:
 Cloud deployment increases the production like environment of the application.
 
-**AD-33:** Multi-language application form
+**AD-34:** Multi-language application form
 
 Date: Week 5-6
 
@@ -348,10 +358,12 @@ Decision: We decided to implement the “several languages” requirement using 
 
 Rationale: The future requirement explicitly calls for a multilingual application form and client-side i18n enables quick language switching without changing stored applicant data.
 
-**AD-34**: Administration sorting/filtering
+**AD-35**: Administration sorting/filtering
 
 Date: Week 5-6
 
 Decision: We decided to do sorting and filtering in the recruiter UI (client-side) using the fetched application data, instead of adding separate backend query variants for each sort/filter option at this stage.
 
 Rationale: Keeps the backend API simpler while meeting the recruiter administration needs in the browser-based UI.
+
+**AD-36**: 
