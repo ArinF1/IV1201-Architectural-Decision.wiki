@@ -346,7 +346,7 @@ Date: Week 5-6
 
 Decision: We decided to implement the “several languages” requirement using client-side internationalization (i18n), with translation keys covering application submission, administration UI labels, and validation messages.
 
-Rationale: The future requirement explicitly calls for a multilingual application form; client-side i18n enables quick language switching without changing stored applicant data.
+Rationale: The future requirement explicitly calls for a multilingual application form and client-side i18n enables quick language switching without changing stored applicant data.
 
 **AD-34**: Administration sorting/filtering
 
