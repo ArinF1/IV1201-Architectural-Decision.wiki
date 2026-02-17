@@ -382,3 +382,11 @@ Date: Week 5-6
 Decision: We decided to use Selenium for extensive end-to-end acceptance testing.
 
 Rationale: Ensures the system works correctly from a real user perspective via the UI, not just unit or recorded tests.
+
+**AD-38**: Frontend Styling with Tailwind CSS
+
+Date: Week 5-6
+
+Decision: We decided to use Tailwind CSS for styling the frontend components.
+
+Rationale: Makes styling faster, consistent, and responsive without custom CSS.
