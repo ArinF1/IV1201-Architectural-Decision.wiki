@@ -374,3 +374,11 @@ Decision: We will implement the recruiter view to display all submitted applicat
 
 Rationale:
 This decision ensures that the recruiter view only displays necessary information like valid applications for handling. Data from the db upholds data integrity and consistency.
+
+**AD-37**: Browser testing
+
+Date: Week 5-6
+
+Decision: We decided to use Selenium for extensive end-to-end acceptance testing.
+
+Rationale: Ensures the system works correctly from a real user perspective via the UI, not just unit or recorded tests.
