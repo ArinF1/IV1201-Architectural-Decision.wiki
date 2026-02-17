@@ -366,4 +366,11 @@ Decision: We decided to do sorting and filtering in the recruiter UI (client-sid
 
 Rationale: Keeps the backend API simpler while meeting the recruiter administration needs in the browser-based UI.
 
-**AD-36**: 
+**AD-36**: Recruiter view for valid submitted applications
+
+Date: Week 5-6
+
+Decision: We will implement the recruiter view to display all submitted applications, both already in the db schema, and new applicants who submit an application. Only complete applications will be visible, i.e. those with filled out competence and availabilities. The view will fetch application data via the backend enpoint /applications. Pagination will be used to limit result size per page, and the profiles will not only display competence and availability, but also includes applicant names, pnr, and application status, i.e. unhandled, Accept or Reject.
+
+Rationale:
+This decision ensures that the recruiter view only displays necessary information like valid applications for handling. Data from the db upholds data integrity and consistency.
