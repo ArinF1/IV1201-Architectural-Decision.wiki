@@ -250,16 +250,6 @@ This will allow us to focus on the necessary work needed to be structured and do
 
 # Iteration 3
 
-**AD-24:** Renaming
-
-Date: Week 5-6
-
-Decision:
-We decided to rename files, functions, and variables to recruitment related naming to achieve finalized production level code in the backend, i.e: Application, getUserID, etc.
-
-Rationale:
-This achieves clarity and upholds to the project requirements.
-
 **AD-25:** Implementing database script with Docker
 
 Date: Week 5-6
