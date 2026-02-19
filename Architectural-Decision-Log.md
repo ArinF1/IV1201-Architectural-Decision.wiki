@@ -315,7 +315,7 @@ This is a core functionality in the system and will utilize all backend layers a
 Date: Week 5-6
 
 Decision:
-We implemenent application submissions as executions with single db transactions, which start and end in the application layer. This spans all related persistence operations.
+We implement application submissions as executions with single db transactions.
 
 Rationale:
 Applications compose of multiple db tables. Therefore, tranactional executions require atomicity to prevent incomplete db inputs, as this would create partial persistence.
