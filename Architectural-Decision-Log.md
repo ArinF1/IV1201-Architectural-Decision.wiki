@@ -391,3 +391,12 @@ Decision: We decided to use improve and further develop the recruiter filter opt
 
 Rationale: To make it easier for recruiters to find the right candidates and improve usability. Recruiters can now bookmark, share, or reload the exact same filtered view from the URL.
 
+**AD-40**: Improved registration feature
+
+Date: Week 7-8
+
+Decision: We decided to use improve and further develop the registration feature. This was done by adding backend validation to the personal number field during registration, ensuring only digits are accepted. Invalid input returns a 400 BAD_REQUEST with a user-facing error message.
+
+Rationale: Prevents invalid data from reaching the database.
+
+
