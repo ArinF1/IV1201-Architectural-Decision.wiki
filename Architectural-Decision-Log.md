@@ -387,7 +387,7 @@ Rationale: Makes styling faster, consistent, and responsive without custom CSS.
 
 Date: Week 7-8
 
-Decision: We decided to use improve and further develop the recruiter filter options. This was done by adding the filters: status, competence, minimum experience, a conditional “Clear filters” button. Furthermore all filter, sort, and page values are stored as URL query params. 
+Decision: We decided to use improve and further develop the recruiter filter options. This was done by adding the filters: status, competence, minimum experience, a conditional “Clear filters” button. Furthermore, all filter, sort, and page values are stored as URL query params. 
 
 Rationale: To make it easier for recruiters to find the right candidates and improve usability. Recruiters can now bookmark, share, or reload the exact same filtered view from the URL.
 
