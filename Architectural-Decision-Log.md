@@ -399,4 +399,10 @@ Decision: We decided to use improve and further develop the registration feature
 
 Rationale: Prevents invalid data from reaching the database.
 
+**AD-41**: Application handling
 
+Date: Week 7-8
+
+Decision: We decided to correctly implement the handling of applications via "Accept" & "Decline" actions that will update a application status accordingly in the db. This should then be visible according to set filters that show handled or unhandled applications. As this is a DB change that modifies persisted data, it will be encapsulated as a db transaction.
+
+Rationale: The handling of applications is a core recruiter use case and requires consistent updates to data. Transactions ensure status changes are safely done and removes potential inconsistencies in application states if update errors would occur during execution of a commit.
