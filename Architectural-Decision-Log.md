@@ -411,6 +411,6 @@ Rationale: The handling of applications is a core recruiter use case and require
 
 Date: Week 7-8
 
-Decision: We decided to implement unit tests via JEST for backend.
+Decision: We decided to implement unit tests via Jest for backend.
 
 Rationale: To fulfill point 20 for task affecting grades.
